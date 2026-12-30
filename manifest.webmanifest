@@ -1,0 +1,24 @@
+{
+  "name": "Yukako · 个人主页",
+  "short_name": "Yukako",
+  "description": "网络菜鸟，终身学习者。折腾网络，热爱游戏，享受生活。",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f3eee4",
+  "theme_color": "#f3eee4",
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
